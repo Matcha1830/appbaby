@@ -1,0 +1,14 @@
+.vscode/templates
+# Google Cloud credentials
+*.json
+assets/*.json
+.env
+
+# Flutter / Android build
+build/
+.android/
+.ios/
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.packages
